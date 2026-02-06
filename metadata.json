@@ -1,0 +1,7 @@
+{
+  "name": "Global Gourmet: Modern Kitchen",
+  "description": "An interactive AI-powered cooking game where you explore global cuisines through a modern, high-tech kitchen experience guided by Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
